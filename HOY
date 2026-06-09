@@ -1,0 +1,167 @@
+#EXTM3U 
+#EXTINF:-1, FIFA+
+https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
+#EXTINF:-1, EVENTO 
+http://45.190.185.204:9000/play/a0kx/index.m3u8
+#EXTINF:-1, SKY LA LIGA
+http://177.10.184.60:8002/play/a01d/index.m3u8
+#EXTINF:-1, SKY LA LIGA OP2
+http://190.61.101.11:7050/play/a04g
+#EXTINF:-1, SKY LA LIGA OP3
+http://201.190.41.246:8822/play/a02h
+#EXTINF:-1, FUTV
+
+#EXTINF:-1, TD+
+http://190.105.128.198:5800/play/a02g
+#EXTINF:-1, TD+ 2
+http://190.105.128.198:5800/play/a02h
+
+#EXTINF:-1, BEINSPORT XTRA Ñ
+https://aegis-cloudfront-1.tubi.video/01f6c149-449b-4248-8bda-2278799205ec/playlist.m3u8
+#EXTINF:-1, BEINSPORT USA
+http://23.237.104.106:8080/USA_BEIN/index.m3u8
+#EXTINF:-1, ESPN DEPORTES
+https://tv.topmediatv.net:25463/live/TopMediaWeb/bOteTR8ED1/112.ts
+#EXTINF:-1, ESPN ARG
+http://playcom.trapemn.tv:1935/transcoderip/espn.stream/playlist.m3u8
+#EXTINF:-1, ESPN OP2
+http://181.78.21.174:8015/play/a00l/index.m3u8
+#EXTINF:-1, ESPN BRASIL 
+https://origin-fast.b-cdn.net/ESPN/tracks-v2a1/mono.ts.m3u8
+#EXTINF:-1, ESPN 2 
+http://181.224.255.210:8001/play/a0oj/index.m3u8
+#EXTINF:-1, ESPN 2 ARG
+http://playcom.trapemn.tv:1935/transcoderip/espn2.stream/playlist.m3u8
+#EXTINF:-1, ESPN 2 BRASIL 
+https://origin-fast.b-cdn.net/ESPN_2/tracks-v2a1/mono.ts.m3u8
+#EXTINF:-1, ESPN 3
+http://179.1.87.75:8098/play/a0hn/index.m3u8
+#EXTINF:-1, ESPN 3 ARG
+http://playcom.trapemn.tv:1935/transcoderip/espn3.stream/playlist.m3u8
+#EXTINF:-1, ESPN 3 BRASIL
+https://origin-fast.b-cdn.net/ESPN_3/tracks-v2a1/mono.ts.m3u8
+#EXTINF:-1, ESPN 3 MX
+http://matrivagoweb.xyz:8080/mauri000/03031993/382708
+#EXTINF:-1, ESPN PREMIUN 
+http://matrivagoweb.xyz:8080/mauri000/03031993/218999
+#EXTINF:-1, ESPN 4
+http://181.224.255.210:8001/play/a0og/index.m3u8
+#EXTINF:-1, ESPN 4 ARG
+http://playcom.trapemn.tv:1935/transcoderip/espn4.stream/playlist.m3u8
+#EXTINF:-1, ESPN 4 BRASIL 
+https://origin-fast.b-cdn.net/ESPN_4/tracks-v2a1/mono.ts.m3u8
+#EXTINF:-1, ESPN 5
+http://181.224.255.210:8001/play/a0pr/index.m3u8
+#EXTINF:-1, ESPN 6
+http://179.1.87.75:8098/play/a0uc/index.m3u8
+#EXTINF:-1, ESPN 7
+http://181.224.255.210:8001/play/a0m5/index.m3u8
+#EXTINF:-1, ESPN XTRA 
+http://201.77.60.62:8002/play/a0kf/index.m3u8 
+
+http://181.224.255.210:8001/play/a075/index.m3u8
+#EXTINF:-1, FOX SPORT AR
+http://matrivagoweb.xyz:8080/mauri000/03031993/52783
+#EXTINF:-1, FOX SPORT MX 
+http://201.77.60.62:8002/play/a0ox/index.m3u8
+#EXTINF:-1, FOX SPORT 2 MX 
+http://179.1.87.75:8098/play/a0fj/index.m3u8
+#EXTINF:-1, FOX SPORT 3 MX 
+ 
+#EXTINF:-1, FOX SPORT PREMIUN
+http://matrivagoweb.xyz:8080/mauri000/03031993/66137
+#EXTINF:-1, TUDN MX
+http://24.152.53.3:8090/play/a012/index.m3u8 
+#EXTINF:-1, TUDN USA
+http://177.10.184.60:8002/play/a00e/index.m3u8
+#EXTINF:-1, DAZN 1 ESP
+http://matrivagoweb.xyz:8080/mauri000/03031993/67369
+#EXTINF:-1, DAZN 
+http://23.237.104.106:8080/DAZN_1/index.m3u8
+#EXTINF:-1, DAZN 2
+http://23.237.104.106:8080/DAZN_2/index.m3u8
+#EXTINF:-1, DAZN 3
+http://23.237.104.106:8080/DAZN_3/index.m3u8
+#EXTINF:-1, DAZN 4
+http://23.237.104.106:8080/DAZN_4/index.m3u8
+#EXTINF:-1, CLARO SPORT 
+http://186.33.25.234:8125/play/a0d3
+#EXTINF:-1, CLARO SPORT 2
+http://186.33.25.234:8125/play/a07c
+#EXTINF:-1, CLARO SPORT MX
+http://201.77.60.62:8002/play/a0cm/index.m3u8
+#EXTINF:-1, FOXONE
+http://190.105.128.198:5800/play/a05p
+#EXTINF:-1, DIRECTV SPORT 
+http://181.224.255.210:8001/play/a0s8/index.m3u8 
+#EXTINF:-1, TNT SPORTS
+http://179.1.87.75:8098/play/a0u6/index.m3u8
+#EXTINF:-1, TNT SPORTS OP2
+http://38.44.109.41:8003/play/a0g4/index.m3u8
+#EXTINF:-1, EVENTO
+http://38.188.186.47:4000/play/a03r/index.m3u8 
+#EXTINF:-1, EVENTO
+http://matrivagoweb.xyz:8080/mauri000/03031993/388224
+#EXTINF:-1, EVENTO
+http://matrivagoweb.xyz:8080/mauri000/03031993/388225
+#EXTINF:-1, EVENTO
+http://matrivagoweb.xyz:8080/mauri000/03031993/388226
+#EXTINF:-1, EVENTO VIX+
+http://matrivagoweb.xyz:8080/mauri000/03031993/381510
+#EXTINF:-1, WIN SPORT 
+http://179.1.87.75:8098/play/a0he/index.m3u8
+#EXTINF:-1, WIN+ SPORT 
+http://190.60.32.178:8178/play/a0fk/index.m3u8
+#EXTINF:-1, WIN+ SPORT OP2
+http://bgdc.live:25461/ryanm1000/6062801911/191006
+#EXTINF:-1, UNIMAS
+https://tv.topmediatv.net:25463/live/TopMediaWeb/bOteTR8ED1/149.ts
+#EXTINF:-1, FOX DEPORTES 
+http://186.33.25.234:8125/play/a04p
+#EXTINF:-1, T Y C SPORT 
+http://playcom.trapemn.tv:1935/transcoderip/tycsports.stream/playlist.m3u8
+#EXTINF:-1, FANATIZ 1
+https://pr745.streamingtv339.com/fanatiz1/tracks-v1a1/mono.m3u8
+#EXTINF:-1, FANATIZ 2
+https://pr745.streamingtv339.com/fanatiz2/tracks-v1a1/mono.m3u8
+#EXTINF:-1, FANATIZ 3
+https://pr745.streamingtv339.com/fanatiz3/tracks-v1a1/mono.m3u8
+#EXTINF:-1, FANATIZ 4
+https://pr745.streamingtv339.com/fanatiz4/tracks-v1a1/mono.m3u8
+#EXTINF:-1, FANATIZ 5
+https://pr745.streamingtv339.com/fanatiz5/tracks-v1a1/mono.m3u8
+#EXTINF:-1, FANATIZ 6
+https://pr745.streamingtv339.com/fanatiz6/tracks-v1a1/mono.m3u8
+#EXTINF:-1, FANATIZ 7
+https://pr745.streamingtv339.com/fanatiz7/tracks-v1a1/mono.m3u8
+#EXTINF:-1, FANATIZ 8
+https://pr745.streamingtv339.com/fanatiz8/tracks-v1a1/mono.m3u8
+#EXTINF:-1, REPRETEL 6
+http://186.33.25.234:8125/play/a09g
+#EXTINF:-1, CANAL 3 GUATE
+http://186.33.25.234:8125/play/a0bg
+#EXTINF:-1, CANAL 4 ES
+http://186.33.25.234:8125/play/a03w
+#EXTINF:-1, SKY BUNDES
+http://190.61.101.11:7050/play/a08z
+#EXTINF:-1,
+http://190.61.101.11:7050/play/a08w/index.m3u8 
+#EXTINF:-1, AZTECA 7
+http://190.61.101.11:7050/play/a09b/index.m3u8
+#EXTINF:-1, AZTECA DEPORTES 
+http://45.173.74.2:2010/play/a07g/index.m3u8
+#EXTINF:-1, CHILEVISION
+http://179.1.87.75:8098/play/a0tw/index.m3u8
+#EXTINF:-1, TELEMUNDO 
+http://38.44.109.41:8003/play/a017
+#EXTINF:-1, CARACOL
+http://190.60.32.178:8178/play/a0aj/index.m3u8
+#EXTINF:-1, QAZSPORTV
+https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
+#EXTINF:-1, TV PUBLICA
+http://playcom.trapemn.tv:1935/transcoderip/tvpublica.stream/playlist.m3u8
+#EXTINF:-1, TSN1
+https://lovely.lovetier.bz/TSN1/tracks-v1a1/mono.m3u8?token=VFNOMXxub19jaGVja19pcHwxNzgxMDQ1NTkw.a6f8ea4ebd2d72c30644b213b4b95706055987c11614502ee4f498169377f717
+#EXTINF:-1, STC SPORT 
+https://live.ktooranb.cfd/tiag3/index.m3u8
+
